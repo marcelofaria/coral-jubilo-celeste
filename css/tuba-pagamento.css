@@ -157,6 +157,10 @@ h1 { margin: 9px 0 10px; font-size: clamp(2.3rem, 5.1vw, 4.3rem); line-height: .
 .projection .overline { color: #dfd2ff; }
 .projection strong { display: block; margin: 9px 0 8px; font-family: 'DM Mono', monospace; font-size: clamp(2rem, 4.5vw, 3.2rem); letter-spacing: -.09em; }
 .projection p { margin: 0; color: var(--soft-ink); line-height: 1.4; }
+.progress-track { height: 9px; margin: 17px 0 23px; overflow: hidden; border-radius: 99px; background: #171624; }
+.progress-track span { display: block; width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #84e5b0, #c9b7ff); transition: width .35s ease; }
+.forecast-label { margin-top: 0 !important; color: #dfd2ff !important; font-family: 'DM Mono', monospace; font-size: .76rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; }
+.projection .remaining-value { margin-top: 7px; font-size: clamp(1.7rem, 3.6vw, 2.5rem); }
 .definition { margin-top: 19px; padding-top: 17px; border-top: 1px dashed #655b88; font-family: 'DM Mono', monospace; font-size: .83rem; line-height: 1.55; }
 .definition b { color: #e4d9ff; }
 
